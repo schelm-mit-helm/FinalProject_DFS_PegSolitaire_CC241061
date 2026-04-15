@@ -1,0 +1,11 @@
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\bin\Debug\net10.0\DataStructureLibrary.deps.json
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\bin\Debug\net10.0\DataStructureLibrary.dll
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\bin\Debug\net10.0\DataStructureLibrary.pdb
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.AssemblyInfoInputs.cache
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.AssemblyInfo.cs
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.csproj.CoreCompileInputs.cache
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.dll
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\refint\DataStructureLibrary.dll
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\DataStructureLibrary.pdb
+C:\Users\hel_g\FHSTP\Final_Project\DataStructureLibrary\obj\Debug\net10.0\ref\DataStructureLibrary.dll
